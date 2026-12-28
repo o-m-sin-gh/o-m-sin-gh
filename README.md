@@ -59,8 +59,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=o-m-sin-gh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=o-m-sin-gh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=o-m-sin-gh&theme=tokyonight" alt="GitHub Stats" />
+<img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=o-m-sin-gh&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
